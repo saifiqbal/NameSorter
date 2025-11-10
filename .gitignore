@@ -111,7 +111,3 @@ UpgradeLog*.htm
 *.cache
 *.swp
 *~
-
-# Output files
-sorted-names-list.txt
-unsorted-names-list.txt
